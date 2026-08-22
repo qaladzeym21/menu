@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>چێشتخانەی ئاراس | مینیوی دیجیتاڵی</title>
+    <!-- Google Fonts (Vazirmatn) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- بەشی سەرەوە -->
+    <header class="hero-header">
+        <div class="overlay"></div>
+        <div class="header-content">
+            <span class="restaurant-tag">ڕەسەنایەتی و تام</span>
+            <h1>چێشتخانەی ئاراس</h1>
+            <p>خۆشترین خواردنە ڕەسەنە کوردییەکان لە ژێر یەک سەقف</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- بەشی گەڕان -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="گەڕان بۆ خواردن یان خواردنەوە..." onkeyup="searchMenu()">
+        </div>
+
+        <!-- فلتەری بەشەکان -->
+        <div class="categories" id="categoryContainer">
+            <button class="cat-btn active" onclick="filterMenu('all', this)">هەموو</button>
+            <button class="cat-btn" onclick="filterMenu('main', this)">خواردنی سەرەکی</button>
+            <button class="cat-btn" onclick="filterMenu('appetizer', this)">پێشخواردن</button>
+            <button class="cat-btn" onclick="filterMenu('drink', this)">خواردنەوەکان</button>
+            <button class="cat-btn" onclick="filterMenu('dessert', this)">شیرینی</button>
+        </div>
+
+        <!-- لیستی خواردنەکان -->
+        <div class="menu-grid" id="menuGrid">
+            <!-- داتاکان لە جافاسکریپتەوە باردەکرێن -->
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 چێشتخانەی ئاراس - هەموو مافەکانی پارێزراوە</p>
+        <p class="sub-footer">درووستکراوە بۆ مینیوی QR Code</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
